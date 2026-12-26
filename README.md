@@ -25,6 +25,7 @@ I regularly solve problems on:
 | [0039-combination-sum](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0041-first-missing-positive) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0130-surrounded-regions](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0130-surrounded-regions) |
@@ -208,6 +209,7 @@ I regularly solve problems on:
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0022-generate-parentheses) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0435-non-overlapping-intervals](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0435-non-overlapping-intervals) |
