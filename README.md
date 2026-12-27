@@ -61,6 +61,7 @@ I regularly solve problems on:
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0268-missing-number) |
@@ -108,6 +109,7 @@ I regularly solve problems on:
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0041-first-missing-positive) |
 | [0076-minimum-window-substring](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0076-minimum-window-substring) |
@@ -130,6 +132,7 @@ I regularly solve problems on:
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/khehrakaur36/DSA-leetcode/tree/master/0022-generate-parentheses) |
